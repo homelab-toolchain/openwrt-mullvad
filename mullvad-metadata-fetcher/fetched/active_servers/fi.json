@@ -173,7 +173,7 @@
     "multihop_port": 3155,
     "socks_name": "fi-hel-wg-socks5-201.relays.mullvad.net",
     "socks_port": 1080,
-    "daita": false
+    "daita": true
   },
   {
     "hostname": "fi-hel-wg-202",
@@ -195,7 +195,7 @@
     "multihop_port": 3194,
     "socks_name": "fi-hel-wg-socks5-202.relays.mullvad.net",
     "socks_port": 1080,
-    "daita": false
+    "daita": true
   },
   {
     "hostname": "fi-hel-wg-203",
@@ -217,6 +217,6 @@
     "multihop_port": 3210,
     "socks_name": "fi-hel-wg-socks5-203.relays.mullvad.net",
     "socks_port": 1080,
-    "daita": false
+    "daita": true
   }
 ]
