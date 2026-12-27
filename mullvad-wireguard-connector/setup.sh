@@ -53,6 +53,7 @@ uci commit network
 echo "Creating WireGuard interface..."
 uci set network.wg0=interface
 uci set network.wg0.proto='wireguard'
+uci set network.wg0.multipath='off'
 uci set network.wg0.private_key="$PERSONAL_PRIVATE_KEY"
 uci add_list network.wg0.addresses="$MULLVAD_LOCAL_IPV4"
 uci add_list network.wg0.addresses="$MULLVAD_LOCAL_IPV6"
